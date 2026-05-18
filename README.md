@@ -11,6 +11,11 @@ JetShark:
 - Hanvish Vdaygiri @HanMLG
 - Yinxuan Liu @YinxuanLiu
 
+## Project Summary
+
+A summary of this project can be found here:  
+[View Project Summary](https://drive.google.com/file/d/1LvXrZOKGj6V24_CfQzPoLimLf0JmHPFF/view)
+
 ## Pipeline
 ![pipeline image](./pipeline.png)
 
